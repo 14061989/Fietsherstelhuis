@@ -79,7 +79,7 @@
 <header class="top"><div class="wrap nav"><a class="brand" href="/">Fiets HerstelHuis Nieuwkoop</a><a class="btn" href="https://wa.me/31627509743">Plan via WhatsApp</a><details class="mobile-nav"><summary>Menu</summary><nav class="mobile-nav-panel" aria-label="Mobiele navigatie"><a href="/">Homepage</a><a href="/#beurten">Onderhoud &amp; prijzen</a><a href="/#werkgebied">Werkgebied &amp; voorrijkosten</a><a href="ebike-reparatie.html">E-bike reparatie</a><a href="bosch-ebike-reparatie.html">Bosch reparatie</a><a href="fatbike-reparatie.html">Fatbike reparatie</a><a href="bakfiets-reparatie.html" aria-current="page">Bakfiets reparatie</a><a href="fietsreparatie-aan-huis.html">Reparatie aan huis</a><a href="fietsenmaker-nieuwkoop.html">Nieuwkoop</a><a href="fietsenmaker-ter-aar.html">Ter Aar</a><a href="fietsenmaker-alphen-aan-den-rijn.html">Alphen aan den Rijn</a><a href="/#reviews">Reviews</a><a href="/#contact">Contact</a></nav></details></div></header>
 <main>
 <section class="hero"><div class="wrap"><div class="eyebrow">Bakfiets service in de regio</div><h1>Bakfiets reparatie in Nieuwkoop</h1><p>Heeft uw bakfiets onderhoud of reparatie nodig? Fiets HerstelHuis Nieuwkoop helpt met gewone en elektrische bakfietsen van verschillende merken. <strong>Wij zijn gespecialiseerd in Urban Arrow bakfietsen</strong>, maar u bent ook met andere bakfietsen van harte welkom.</p><div class="actions"><a class="btn" href="https://wa.me/31627509743">Stuur een WhatsApp</a><a class="secondary" href="tel:+31627509743">Bel direct</a></div></div></section>
-<section class="photo-section"><div class="wrap"><figure class="photo-card"><img src="urban-arrow-bakfiets-reparatie.webp" alt="Urban Arrow bakfiets voor reparatie en onderhoud bij Fiets HerstelHuis Nieuwkoop" loading="lazy" decoding="async"><figcaption>Onderhoud en reparatie aan bakfietsen, waaronder Urban Arrow.</figcaption></figure></div></section>
+<section class="photo-section"><div class="wrap"><figure class="photo-card"><img src="urban-arrow-bakfiets-reparatie.webp" alt="Urban Arrow bakfiets voor reparatie en onderhoud bij Fiets HerstelHuis Nieuwkoop" loading="lazy" decoding="async" width="1600" height="1200"><figcaption>Onderhoud en reparatie aan bakfietsen, waaronder Urban Arrow.</figcaption></figure></div></section>
 
 <section class="section"><div class="wrap"><div class="eyebrow">Onderhoud & reparatie</div><h2>Bakfiets reparatie voor verschillende merken</h2><p>Een bakfiets wordt vaak dagelijks intensief gebruikt en is zwaarder belast dan een gewone fiets. We controleren daarom niet alleen de directe klacht, maar kijken ook naar onderdelen die belangrijk zijn voor veilig en betrouwbaar gebruik.</p><div class="grid">
 <div class="card"><h3>Remmen</h3><p>Controle, afstelling en reparatie van remsystemen. Bij een zware bakfiets zijn krachtige en gelijkmatig werkende remmen extra belangrijk.</p></div>
@@ -92,4 +92,21 @@
 <section class="section dark"><div class="wrap"><div class="eyebrow">Meer specialistische service</div><h2>Ook voor e-bikes en fatbikes</h2><p>Bekijk ook onze pagina's over <a class="textlink" href="bosch-ebike-reparatie.html">Bosch e-bike reparatie</a> en <a class="textlink" href="fatbike-reparatie.html">fatbike reparatie</a>. Voor algemene fietsservice kunt u terecht bij onze <a class="textlink" href="fietsenmaker-nieuwkoop.html">fietsenmaker in Nieuwkoop</a>.</p><div class="actions"><a class="btn" href="https://wa.me/31627509743">Vraag een prijsopgave</a><a class="secondary" href="/">Terug naar de homepage</a></div></div></section>
 </main>
 <footer class="footer">© Fiets HerstelHuis Nieuwkoop · Uw fiets, onze zorg!</footer>
-<nav class="mobile-contact-bar" aria-label="Direct contact"><a class="secondary" href="tel:+31627509743">Direct bellen</a><a class="btn" href="https://wa.me/31627509743">WhatsApp afspraak</a></nav></body></html>
+<nav class="mobile-contact-bar" aria-label="Direct contact"><a class="secondary" href="tel:+31627509743">Direct bellen</a><a class="btn" href="https://wa.me/31627509743">WhatsApp afspraak</a></nav><script id="mobile-menu-controls">
+(function(){
+  var menu=document.querySelector('details.mobile-nav');
+  if(!menu)return;
+  var summary=menu.querySelector('summary');
+  function closeMenu(){menu.open=false;}
+  menu.addEventListener('click',function(event){
+    if(event.target.closest('a'))closeMenu();
+  });
+  document.addEventListener('click',function(event){
+    if(menu.open&&!menu.contains(event.target))closeMenu();
+  });
+  document.addEventListener('keydown',function(event){
+    if(event.key==='Escape'&&menu.open){closeMenu();summary.focus();}
+  });
+  window.addEventListener('pageshow',closeMenu);
+})();
+</script></body></html>
