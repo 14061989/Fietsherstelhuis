@@ -1,7 +1,7 @@
 "use strict";
 // Add the real measurement ID only after reviewing consent, privacy and GA4 settings.
 // Empty ID disables all analytics and leaves the UI unchanged.
-const FHN_GA4_ID = "";
+const FHN_GA4_ID = "G-WJB7YYSG1X";
 function contactType(href) {
   if (/^tel:/i.test(href)) return "phone_click";
   if (/^mailto:/i.test(href)) return "email_click";
