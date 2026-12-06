@@ -79,7 +79,7 @@
 <header class="top"><div class="wrap nav"><a class="brand" href="/">Fiets HerstelHuis Nieuwkoop</a><a class="btn" href="https://wa.me/31627509743">Plan via WhatsApp</a><details class="mobile-nav"><summary>Menu</summary><nav class="mobile-nav-panel" aria-label="Mobiele navigatie"><a href="/">Homepage</a><a href="/#beurten">Onderhoud &amp; prijzen</a><a href="/#werkgebied">Werkgebied &amp; voorrijkosten</a><a href="ebike-reparatie.html">E-bike reparatie</a><a href="bosch-ebike-reparatie.html">Bosch reparatie</a><a href="fatbike-reparatie.html" aria-current="page">Fatbike reparatie</a><a href="bakfiets-reparatie.html">Bakfiets reparatie</a><a href="fietsreparatie-aan-huis.html">Reparatie aan huis</a><a href="fietsenmaker-nieuwkoop.html">Nieuwkoop</a><a href="fietsenmaker-ter-aar.html">Ter Aar</a><a href="fietsenmaker-alphen-aan-den-rijn.html">Alphen aan den Rijn</a><a href="/#reviews">Reviews</a><a href="/#contact">Contact</a></nav></details></div></header>
 <main>
 <section class="hero"><div class="wrap"><div class="eyebrow">Fatbike service in de regio</div><h1>Fatbike reparatie in Nieuwkoop</h1><p>Heeft uw fatbike onderhoud of reparatie nodig? Fiets HerstelHuis Nieuwkoop helpt met veelvoorkomende mechanische en elektrische problemen aan fatbikes. Waar mogelijk komen wij bij u op locatie.</p><div class="actions"><a class="btn" href="https://wa.me/31627509743">Stuur een WhatsApp</a><a class="secondary" href="tel:+31627509743">Bel direct</a></div></div></section>
-<section class="photo-section"><div class="wrap"><figure class="photo-card"><img src="fatbike-aandrijving-reparatie.webp" alt="Fatbike aandrijving en crank voor reparatie bij Fiets HerstelHuis Nieuwkoop" loading="lazy" decoding="async"><figcaption>Ook voor onderhoud en reparatie aan de aandrijving van fatbikes.</figcaption></figure></div></section>
+<section class="photo-section"><div class="wrap"><figure class="photo-card"><img src="fatbike-aandrijving-reparatie.webp" alt="Fatbike aandrijving en crank voor reparatie bij Fiets HerstelHuis Nieuwkoop" loading="lazy" decoding="async" width="480" height="639"><figcaption>Ook voor onderhoud en reparatie aan de aandrijving van fatbikes.</figcaption></figure></div></section>
 
 <section class="section"><div class="wrap"><div class="eyebrow">Onderhoud & herstel</div><h2>Veelvoorkomende fatbike reparaties</h2><p>Fatbikes zijn zwaar en worden vaak intensief gebruikt. Daardoor krijgen onderdelen zoals remmen, banden en aandrijving veel te verduren. We controleren de fiets zorgvuldig en bespreken vooraf wat nodig is.</p><div class="grid">
 <div class="card"><h3>Remmen</h3><p>Remmen afstellen, remblokken vervangen en controle van het remsysteem. Goed werkende remmen zijn bij een zware fatbike extra belangrijk.</p></div>
@@ -92,4 +92,21 @@
 <section class="section dark"><div class="wrap"><div class="eyebrow">Ook e-bike specialist</div><h2>Meer dan alleen fatbikes</h2><p>Heeft u daarnaast een elektrische fiets met Bosch-systeem? Bekijk onze pagina over <a class="textlink" href="bosch-ebike-reparatie.html">Bosch e-bike reparatie</a>. Voor algemene fietsservice kunt u ook terecht bij onze <a class="textlink" href="fietsenmaker-nieuwkoop.html">fietsenmaker in Nieuwkoop</a>.</p><div class="actions"><a class="btn" href="https://wa.me/31627509743">Vraag een prijsopgave</a><a class="secondary" href="/">Terug naar de homepage</a></div></div></section>
 </main>
 <footer class="footer">© Fiets HerstelHuis Nieuwkoop · Uw fiets, onze zorg!</footer>
-<nav class="mobile-contact-bar" aria-label="Direct contact"><a class="secondary" href="tel:+31627509743">Direct bellen</a><a class="btn" href="https://wa.me/31627509743">WhatsApp afspraak</a></nav></body></html>
+<nav class="mobile-contact-bar" aria-label="Direct contact"><a class="secondary" href="tel:+31627509743">Direct bellen</a><a class="btn" href="https://wa.me/31627509743">WhatsApp afspraak</a></nav><script id="mobile-menu-controls">
+(function(){
+  var menu=document.querySelector('details.mobile-nav');
+  if(!menu)return;
+  var summary=menu.querySelector('summary');
+  function closeMenu(){menu.open=false;}
+  menu.addEventListener('click',function(event){
+    if(event.target.closest('a'))closeMenu();
+  });
+  document.addEventListener('click',function(event){
+    if(menu.open&&!menu.contains(event.target))closeMenu();
+  });
+  document.addEventListener('keydown',function(event){
+    if(event.key==='Escape'&&menu.open){closeMenu();summary.focus();}
+  });
+  window.addEventListener('pageshow',closeMenu);
+})();
+</script></body></html>
