@@ -69,5 +69,22 @@
 <section class="section"><div class="wrap"><h2>Ook actief in Nieuwkoop en Ter Aar</h2><p>Naast Alphen aan den Rijn helpen we fietsers in de omliggende regio. Bekijk onze pagina's voor <a class="textlink" href="fietsenmaker-nieuwkoop.html">fietsenmaker Nieuwkoop</a> en <a class="textlink" href="fietsenmaker-ter-aar.html">fietsenmaker Ter Aar</a>.</p><p>Een afspraak maken kan eenvoudig via WhatsApp of telefonisch.</p><a class="btn" href="https://wa.me/31627509743">Neem contact op</a></div></section>
 </main>
 <footer class="footer">© Fiets HerstelHuis Nieuwkoop · Uw fiets, onze zorg!</footer>
-<nav class="mobile-contact-bar" aria-label="Direct contact"><a class="secondary" href="tel:+31627509743">Direct bellen</a><a class="btn" href="https://wa.me/31627509743">WhatsApp afspraak</a></nav></body>
+<nav class="mobile-contact-bar" aria-label="Direct contact"><a class="secondary" href="tel:+31627509743">Direct bellen</a><a class="btn" href="https://wa.me/31627509743">WhatsApp afspraak</a></nav><script id="mobile-menu-controls">
+(function(){
+  var menu=document.querySelector('details.mobile-nav');
+  if(!menu)return;
+  var summary=menu.querySelector('summary');
+  function closeMenu(){menu.open=false;}
+  menu.addEventListener('click',function(event){
+    if(event.target.closest('a'))closeMenu();
+  });
+  document.addEventListener('click',function(event){
+    if(menu.open&&!menu.contains(event.target))closeMenu();
+  });
+  document.addEventListener('keydown',function(event){
+    if(event.key==='Escape'&&menu.open){closeMenu();summary.focus();}
+  });
+  window.addEventListener('pageshow',closeMenu);
+})();
+</script></body>
 </html>
