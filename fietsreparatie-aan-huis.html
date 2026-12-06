@@ -79,7 +79,7 @@
 <header class="top"><div class="wrap nav"><a class="brand" href="/">Fiets HerstelHuis Nieuwkoop</a><a class="btn" href="https://wa.me/31627509743">Plan via WhatsApp</a><details class="mobile-nav"><summary>Menu</summary><nav class="mobile-nav-panel" aria-label="Mobiele navigatie"><a href="/">Homepage</a><a href="/#beurten">Onderhoud &amp; prijzen</a><a href="/#werkgebied">Werkgebied &amp; voorrijkosten</a><a href="ebike-reparatie.html">E-bike reparatie</a><a href="bosch-ebike-reparatie.html">Bosch reparatie</a><a href="fatbike-reparatie.html">Fatbike reparatie</a><a href="bakfiets-reparatie.html">Bakfiets reparatie</a><a href="fietsreparatie-aan-huis.html" aria-current="page">Reparatie aan huis</a><a href="fietsenmaker-nieuwkoop.html">Nieuwkoop</a><a href="fietsenmaker-ter-aar.html">Ter Aar</a><a href="fietsenmaker-alphen-aan-den-rijn.html">Alphen aan den Rijn</a><a href="/#reviews">Reviews</a><a href="/#contact">Contact</a></nav></details></div></header>
 <main>
 <section class="hero"><div class="wrap"><div class="eyebrow">Mobiele fietsservice in de regio</div><h1>Fietsreparatie aan huis</h1><p>Geen gedoe met een kapotte fiets naar de fietsenmaker brengen. Met onze <strong>mobiele fietsservice</strong> komt Fiets HerstelHuis Nieuwkoop waar mogelijk naar u toe voor <strong>fietsreparatie en onderhoud op locatie</strong>. Voor gewone fietsen, e-bikes, fatbikes en bakfietsen. <strong>Binnen ons werkgebied rekenen wij geen voorrijkosten.</strong></p><div class="actions"><a class="btn" href="https://wa.me/31627509743">Stuur een WhatsApp</a><a class="secondary" href="tel:+31627509743">Bel direct</a></div></div></section>
-<section class="photo-section"><div class="wrap"><figure class="photo-card"><img src="bosch-diagnose-urban-arrow-bakfiets.webp" alt="Mobiele fietsservice met Bosch diagnose aan een Urban Arrow bakfiets" loading="lazy" decoding="async"><figcaption>Mobiele fietsservice: diagnose en reparatie waar mogelijk op locatie.</figcaption></figure></div></section>
+<section class="photo-section"><div class="wrap"><figure class="photo-card"><img src="bosch-diagnose-urban-arrow-bakfiets.webp" alt="Mobiele fietsservice met Bosch diagnose aan een Urban Arrow bakfiets" loading="lazy" decoding="async" width="1600" height="1200"><figcaption>Mobiele fietsservice: diagnose en reparatie waar mogelijk op locatie.</figcaption></figure></div></section>
 
 <section class="section"><div class="wrap"><div class="eyebrow">Service op locatie</div><h2>Mobiele fietsservice: uw fiets laten repareren zonder vervoer</h2><p>Een lekke band, slecht werkende remmen of een storing aan een e-bike komt bijna nooit gelegen. Met reparatie aan huis hoeft u de fiets niet in een auto, bus of aanhanger te vervoeren. We bekijken de klacht op locatie en voeren werkzaamheden uit die daar verantwoord en praktisch uitgevoerd kunnen worden.</p><div class="grid">
 <div class="card"><h3>Gewone fietsen</h3><p>Onderhoud en reparaties aan stadsfietsen, moederfietsen, transportfietsen en andere dagelijkse fietsen.</p></div>
@@ -92,4 +92,21 @@
 <section class="section dark"><div class="wrap"><div class="eyebrow">Specialistische reparaties</div><h2>Ook specialistische fietsservice</h2><p>Lees meer over <a class="textlink" href="bosch-ebike-reparatie.html">Bosch e-bike reparatie</a>, <a class="textlink" href="fatbike-reparatie.html">fatbike reparatie</a> en <a class="textlink" href="bakfiets-reparatie.html">bakfiets reparatie</a>. Voor onze lokale algemene service bekijkt u de pagina <a class="textlink" href="fietsenmaker-nieuwkoop.html">fietsenmaker Nieuwkoop</a>.</p><div class="actions"><a class="btn" href="https://wa.me/31627509743">Vraag een prijsopgave</a><a class="secondary" href="/">Terug naar de homepage</a></div></div></section>
 </main>
 <footer class="footer">© Fiets HerstelHuis Nieuwkoop · Uw fiets, onze zorg!</footer>
-<nav class="mobile-contact-bar" aria-label="Direct contact"><a class="secondary" href="tel:+31627509743">Direct bellen</a><a class="btn" href="https://wa.me/31627509743">WhatsApp afspraak</a></nav></body></html>
+<nav class="mobile-contact-bar" aria-label="Direct contact"><a class="secondary" href="tel:+31627509743">Direct bellen</a><a class="btn" href="https://wa.me/31627509743">WhatsApp afspraak</a></nav><script id="mobile-menu-controls">
+(function(){
+  var menu=document.querySelector('details.mobile-nav');
+  if(!menu)return;
+  var summary=menu.querySelector('summary');
+  function closeMenu(){menu.open=false;}
+  menu.addEventListener('click',function(event){
+    if(event.target.closest('a'))closeMenu();
+  });
+  document.addEventListener('click',function(event){
+    if(menu.open&&!menu.contains(event.target))closeMenu();
+  });
+  document.addEventListener('keydown',function(event){
+    if(event.key==='Escape'&&menu.open){closeMenu();summary.focus();}
+  });
+  window.addEventListener('pageshow',closeMenu);
+})();
+</script></body></html>
