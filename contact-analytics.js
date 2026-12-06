@@ -68,7 +68,8 @@ function install(w,d,id) {
   for(const [label,value] of [["Weigeren","denied"],["Toestaan","granted"]]){
     const button=d.createElement("button");button.type="button";button.textContent=label;button.addEventListener("click",()=>choose(value));controls.appendChild(button);
   }
-  panel.appendChild(heading);panel.appendChild(explanation);panel.appendChild(controls);d.body.appendChild(panel);
+  const policy=d.createElement("a");policy.href="/privacyverklaring.html";policy.textContent="Lees onze privacy- en cookieverklaring";policy.style.cssText="display:block;color:#3f5f00;text-decoration:underline;margin:0 0 12px";
+  panel.appendChild(heading);panel.appendChild(explanation);panel.appendChild(policy);panel.appendChild(controls);d.body.appendChild(panel);
   const settings=d.createElement("button");settings.type="button";settings.className="fhn-cookie-settings";settings.textContent="Privacy- en cookie-instellingen";settings.addEventListener("click",()=>{panel.hidden=false;controls.querySelector("button").focus();});(d.querySelector("footer")||d.body).appendChild(settings);
   if(choice==="granted")start();
 }
