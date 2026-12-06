@@ -79,7 +79,7 @@
 <header class="top"><div class="wrap nav"><a class="brand" href="/">Fiets HerstelHuis Nieuwkoop</a><a class="btn" href="https://wa.me/31627509743">Plan via WhatsApp</a><details class="mobile-nav"><summary>Menu</summary><nav class="mobile-nav-panel" aria-label="Mobiele navigatie"><a href="/">Homepage</a><a href="/#beurten">Onderhoud &amp; prijzen</a><a href="/#werkgebied">Werkgebied &amp; voorrijkosten</a><a href="ebike-reparatie.html">E-bike reparatie</a><a href="bosch-ebike-reparatie.html">Bosch reparatie</a><a href="fatbike-reparatie.html">Fatbike reparatie</a><a href="bakfiets-reparatie.html">Bakfiets reparatie</a><a href="fietsreparatie-aan-huis.html">Reparatie aan huis</a><a href="fietsenmaker-nieuwkoop.html">Nieuwkoop</a><a href="fietsenmaker-ter-aar.html" aria-current="page">Ter Aar</a><a href="fietsenmaker-alphen-aan-den-rijn.html">Alphen aan den Rijn</a><a href="/#reviews">Reviews</a><a href="/#contact">Contact</a></nav></details></div></header>
 <main>
 <section class="hero"><div class="wrap"><div class="eyebrow">Fietsenmaker voor Ter Aar</div><h1>Fietsreparatie aan huis in Ter Aar</h1><p>Woont u in <strong>Ter Aar</strong> en zoekt u een fietsenmaker zonder uw fiets eerst te hoeven vervoeren? Fiets HerstelHuis Nieuwkoop komt waar mogelijk naar u toe voor <strong>fietsreparatie en onderhoud op locatie</strong>. We helpen met gewone fietsen, e-bikes, fatbikes en bakfietsen.</p><div class="actions"><a class="btn" href="https://wa.me/31627509743">Stuur een WhatsApp</a><a class="secondary" href="tel:+31627509743">Bel direct</a></div></div></section>
-<section class="photo-section"><div class="wrap"><figure class="photo-card"><img src="elektrische-stadsfiets-reparatie-nieuwkoop.webp" alt="Elektrische fiets voor fietsreparatie aan huis in Ter Aar" loading="lazy" decoding="async"><figcaption>Fietsreparatie en onderhoud aan huis in Ter Aar en omgeving.</figcaption></figure></div></section>
+<section class="photo-section"><div class="wrap"><figure class="photo-card"><img src="elektrische-stadsfiets-reparatie-nieuwkoop.webp" alt="Elektrische fiets voor fietsreparatie aan huis in Ter Aar" loading="lazy" decoding="async" width="1600" height="1200"><figcaption>Fietsreparatie en onderhoud aan huis in Ter Aar en omgeving.</figcaption></figure></div></section>
 
 
 <section class="section"><div class="wrap"><div class="eyebrow">Lokale service</div><h2>Een mobiele fietsenmaker voor Ter Aar</h2><p>Een fiets met een lekke band, slecht werkende remmen of een e-bike met een storing is lastig te vervoeren. Daarom bieden we in Ter Aar en omliggende plaatsen service aan huis. U kunt vooraf via WhatsApp kort uitleggen wat er aan de hand is; foto's of een korte video helpen vaak bij een eerste inschatting.</p><div class="grid">
@@ -94,4 +94,21 @@
 <section class="section"><div class="wrap"><div class="eyebrow">Specialistische fietsservice</div><h2>Ook voor e-bike, fatbike en bakfiets</h2><p>Naast algemene fietsreparatie kunt u bij ons terecht voor specialistische werkzaamheden. Bekijk ook onze pagina's over <a href="ebike-reparatie.html"><strong>e-bike reparatie</strong></a>, <a href="bosch-ebike-reparatie.html"><strong>Bosch e-bike reparatie</strong></a>, <a href="fatbike-reparatie.html"><strong>fatbike reparatie</strong></a> en <a href="bakfiets-reparatie.html"><strong>bakfiets reparatie</strong></a>.</p><div class="actions"><a class="btn" href="https://wa.me/31627509743">Vraag een prijsopgave</a><a class="secondary" href="/">Terug naar de homepage</a></div></div></section>
 </main>
 <footer class="footer">© Fiets HerstelHuis Nieuwkoop · Uw fiets, onze zorg!</footer>
-<nav class="mobile-contact-bar" aria-label="Direct contact"><a class="secondary" href="tel:+31627509743">Direct bellen</a><a class="btn" href="https://wa.me/31627509743">WhatsApp afspraak</a></nav></body></html>
+<nav class="mobile-contact-bar" aria-label="Direct contact"><a class="secondary" href="tel:+31627509743">Direct bellen</a><a class="btn" href="https://wa.me/31627509743">WhatsApp afspraak</a></nav><script id="mobile-menu-controls">
+(function(){
+  var menu=document.querySelector('details.mobile-nav');
+  if(!menu)return;
+  var summary=menu.querySelector('summary');
+  function closeMenu(){menu.open=false;}
+  menu.addEventListener('click',function(event){
+    if(event.target.closest('a'))closeMenu();
+  });
+  document.addEventListener('click',function(event){
+    if(menu.open&&!menu.contains(event.target))closeMenu();
+  });
+  document.addEventListener('keydown',function(event){
+    if(event.key==='Escape'&&menu.open){closeMenu();summary.focus();}
+  });
+  window.addEventListener('pageshow',closeMenu);
+})();
+</script></body></html>
