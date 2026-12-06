@@ -24,6 +24,45 @@
 .photo-grid .photo-card img{aspect-ratio:4/3;object-fit:cover}
 @media(max-width:800px){.photo-grid{grid-template-columns:1fr}.photo-section{padding:30px 0}}
 
+
+/* Consistent mobile navigation and contact controls */
+.mobile-nav,.mobile-contact-bar{display:none}
+@media(max-width:800px){
+ html{scroll-padding-top:82px}
+ body{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+ .wrap{width:calc(100% - 32px)}
+ .top{position:sticky;top:0;z-index:10}
+ .nav{position:relative;min-height:66px;padding:8px 0;flex-direction:row;align-items:center;gap:12px}
+ .nav .brand{min-width:0;font-size:1rem;line-height:1.2}
+ .nav>.btn{display:none}
+ .mobile-nav{display:block;flex:0 0 auto}
+ .mobile-nav summary{list-style:none;display:flex;align-items:center;gap:7px;min-height:44px;padding:8px 13px;border:1px solid #53605c;border-radius:12px;color:#fff;font-weight:800;cursor:pointer}
+ .mobile-nav summary::-webkit-details-marker{display:none}
+ .mobile-nav summary::before{content:'☰';font-size:1.2rem}
+ .mobile-nav[open] summary::before{content:'✕'}
+ .mobile-nav-panel{position:absolute;top:100%;right:0;width:min(340px,100%);max-height:calc(100vh - 150px);max-height:calc(100dvh - 150px);overflow-y:auto;overscroll-behavior:contain;padding:8px;background:#11191c;border:1px solid #384340;border-radius:0 0 16px 16px;box-shadow:0 12px 24px #0005}
+ .mobile-nav-panel a{display:flex;align-items:center;min-height:44px;padding:10px 12px;border-radius:8px;color:#fff;text-decoration:none;font-weight:700}
+ .mobile-nav-panel a+a{border-top:1px solid #283432}
+ .mobile-nav-panel a:hover,.mobile-nav-panel a:focus-visible,.mobile-nav-panel a[aria-current=page]{background:var(--g);color:#071012}
+ .hero{padding:34px 0 32px}
+ .hero h1{font-size:clamp(2.2rem,8vw,3.8rem);margin:12px 0 16px;overflow-wrap:break-word}
+ .hero p{font-size:1.06rem;line-height:1.55}
+ .eyebrow{font-size:.72rem;letter-spacing:1px}
+ .section{padding:40px 0}
+ .photo-section{padding:24px 0}
+ .section h2{font-size:clamp(1.7rem,6.6vw,2.7rem);line-height:1.15;overflow-wrap:break-word}
+ .grid,.photo-grid{grid-template-columns:minmax(0,1fr);gap:12px}
+ .card,.areas{min-width:0;padding:18px;border-radius:16px;overflow-wrap:break-word}
+ .actions{gap:9px;margin-top:20px}
+ .btn,.secondary{min-height:48px;display:inline-flex;align-items:center;justify-content:center;text-align:center;line-height:1.3}
+ .actions .btn,.actions .secondary{flex:1 1 145px;padding:11px 12px}
+ .section:not(.dark) .secondary{color:#111}
+ .section:not(.dark) .eyebrow,.section:not(.dark) .textlink{color:#527900}
+ .mobile-contact-bar{position:fixed;z-index:20;bottom:0;left:0;right:0;display:grid;grid-template-columns:1fr 1.35fr;gap:8px;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:#071012;border-top:1px solid #384340;box-shadow:0 -4px 20px #0003}
+ .mobile-contact-bar a{min-width:0;font-size:.95rem;padding:10px 8px;text-decoration:none}
+ a:focus-visible,summary:focus-visible{outline:2px solid #527900;outline-offset:3px}
+ .top a:focus-visible,.top summary:focus-visible,.dark a:focus-visible,.hero a:focus-visible,.mobile-contact-bar a:focus-visible{outline-color:var(--g)}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -37,7 +76,7 @@
 </script>
 </head>
 <body>
-<header class="top"><div class="wrap nav"><a class="brand" href="/">Fiets HerstelHuis Nieuwkoop</a><a class="btn" href="https://wa.me/31627509743">Plan via WhatsApp</a></div></header>
+<header class="top"><div class="wrap nav"><a class="brand" href="/">Fiets HerstelHuis Nieuwkoop</a><a class="btn" href="https://wa.me/31627509743">Plan via WhatsApp</a><details class="mobile-nav"><summary>Menu</summary><nav class="mobile-nav-panel" aria-label="Mobiele navigatie"><a href="/">Homepage</a><a href="/#beurten">Onderhoud &amp; prijzen</a><a href="/#werkgebied">Werkgebied &amp; voorrijkosten</a><a href="ebike-reparatie.html">E-bike reparatie</a><a href="bosch-ebike-reparatie.html">Bosch reparatie</a><a href="fatbike-reparatie.html" aria-current="page">Fatbike reparatie</a><a href="bakfiets-reparatie.html">Bakfiets reparatie</a><a href="fietsreparatie-aan-huis.html">Reparatie aan huis</a><a href="fietsenmaker-nieuwkoop.html">Nieuwkoop</a><a href="fietsenmaker-ter-aar.html">Ter Aar</a><a href="fietsenmaker-alphen-aan-den-rijn.html">Alphen aan den Rijn</a><a href="/#reviews">Reviews</a><a href="/#contact">Contact</a></nav></details></div></header>
 <main>
 <section class="hero"><div class="wrap"><div class="eyebrow">Fatbike service in de regio</div><h1>Fatbike reparatie in Nieuwkoop</h1><p>Heeft uw fatbike onderhoud of reparatie nodig? Fiets HerstelHuis Nieuwkoop helpt met veelvoorkomende mechanische en elektrische problemen aan fatbikes. Waar mogelijk komen wij bij u op locatie.</p><div class="actions"><a class="btn" href="https://wa.me/31627509743">Stuur een WhatsApp</a><a class="secondary" href="tel:+31627509743">Bel direct</a></div></div></section>
 <section class="photo-section"><div class="wrap"><figure class="photo-card"><img src="fatbike-aandrijving-reparatie.webp" alt="Fatbike aandrijving en crank voor reparatie bij Fiets HerstelHuis Nieuwkoop" loading="lazy" decoding="async"><figcaption>Ook voor onderhoud en reparatie aan de aandrijving van fatbikes.</figcaption></figure></div></section>
@@ -53,4 +92,4 @@
 <section class="section dark"><div class="wrap"><div class="eyebrow">Ook e-bike specialist</div><h2>Meer dan alleen fatbikes</h2><p>Heeft u daarnaast een elektrische fiets met Bosch-systeem? Bekijk onze pagina over <a class="textlink" href="bosch-ebike-reparatie.html">Bosch e-bike reparatie</a>. Voor algemene fietsservice kunt u ook terecht bij onze <a class="textlink" href="fietsenmaker-nieuwkoop.html">fietsenmaker in Nieuwkoop</a>.</p><div class="actions"><a class="btn" href="https://wa.me/31627509743">Vraag een prijsopgave</a><a class="secondary" href="/">Terug naar de homepage</a></div></div></section>
 </main>
 <footer class="footer">© Fiets HerstelHuis Nieuwkoop · Uw fiets, onze zorg!</footer>
-</body></html>
+<nav class="mobile-contact-bar" aria-label="Direct contact"><a class="secondary" href="tel:+31627509743">Direct bellen</a><a class="btn" href="https://wa.me/31627509743">WhatsApp afspraak</a></nav></body></html>
